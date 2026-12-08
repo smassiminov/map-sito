@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max Academy Pratiche</title>
+<meta name="claude:search" content="Pagina di presentazione di Max Academy Pratiche (MAP), programma per società di calcio giovanile che gestisce documenti degli atleti, visite mediche, tesseramenti e distinte verso la Federazione, con i dati sul computer della società. Sfondo nero con azzurro, logo MAP con campo da calcio, schermata di esempio e modulo di contatto.">
+<meta name="description" content="MAP tiene in ordine documenti, visite mediche, tesseramenti e distinte della tua Società. Tutto sul PC della Società, niente app da installare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%238FB8D9'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+/* VOICE presentazione a dirigenti di società sportive: concreta, sobria, sicura; niente slogan vuoti
+   IDEA la schermata di avvio di MAP: nero da spogliatoio di sera, linee del campo grigie, la P azzurra
+   PICTURE una finestra di MAP disegnata: atleti con i colori di stato, scadenze, pratica pronta per la firma
+   COLOUR nero #0b0b0c, grigio gesso #C9CED6, azzurro chiaro #8FB8D9, azzurro MAP #0B6BCB; sezioni chiare in bianco
+   TYPE Barlow Condensed (titoli, come in MAP) + Barlow
+   LAYOUT hero nero a due colonne (testo, finestra) che sul telefono si impila; poi bande alternate chiaro/scuro */
+:root{color-scheme:light dark;--nero:#0b0b0c;--gesso:#C9CED6;--cielo:#8FB8D9;--blu:#0B6BCB;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#0F2740,#e8edf3);--soft:light-dark(#4B5D70,#a7b4c2);--riga:light-dark(#E4EBF1,#232a33);--card:light-dark(#F4F7FA,#161b22);--rosso:#C7361F;--arancio:#E08A00;--giallo:#B7791F;--verde:#1E9A5A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.scuro{background:var(--nero);color:#eef2f6}
+.scuro .soft{color:#a9b3bf}
+/* barra */
+.barra{position:sticky;top:0;z-index:5;background:rgba(11,11,12,.92);backdrop-filter:blur(6px);color:#eef2f6;padding:10px max(5vw,16px)}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.barra nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:500}
+.barra nav a{text-decoration:none;color:#c9d2dc}
+.barra nav a:hover{color:#fff}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:800 30px/1 "Segoe UI",Roboto,Arial,sans-serif;letter-spacing:2px;color:var(--gesso)}
+.logo b i{font-style:normal;color:var(--cielo)}
+.logo span{font:600 15px/1.1 Barlow,sans-serif;color:#dfe5ec}
+.logo span em{font-style:normal;color:var(--cielo)}
+.bott{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;background:var(--blu);color:#fff;text-decoration:none;font-weight:600;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.bott:hover{background:#0a5db0}
+.bott:focus-visible,.barra a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--cielo);outline-offset:2px}
+.bott.vuoto{background:transparent;border:2px solid #3a4452;color:#eef2f6}
+.barra .bott{min-height:40px;padding:0 16px;font-size:15px}
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 80% 0%,#16263a 0%,transparent 60%),linear-gradient(160deg,#0a0a0a,#141414 55%,#000);color:#eef2f6}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center}
+.marchio{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.marchio .lett{font:800 clamp(54px,8vw,76px)/1 "Segoe UI",Roboto,Arial,sans-serif;letter-spacing:4px;color:var(--gesso)}
+.marchio .lett i{font-style:normal;color:var(--cielo)}
+.marchio svg{width:clamp(110px,14vw,150px);height:auto;color:#6d7580}
+.hero h1{font-size:clamp(38px,5.4vw,56px);text-wrap:balance;color:#fff}
+.hero p.lead{font-size:19px;color:#c3ccd6;max-width:34em;margin:18px 0 26px}
+.azioni{display:flex;flex-wrap:wrap;gap:12px}
+.punti{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;color:#c3ccd6;font-size:15px;padding:0;list-style:none}
+.punti li{display:flex;align-items:center;gap:8px}
+.punti li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cielo)}
+/* finestra di MAP disegnata */
+.fin{background:#f4f7fa;color:#0F2740;border-radius:12px;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);overflow:hidden;font-size:14px}
+.fin-testa{display:flex;align-items:center;gap:8px;background:#0F2740;color:#fff;padding:9px 14px}
+.fin-testa i{width:10px;height:10px;border-radius:50%;background:#3d5571}
+.fin-testa b{font-family:"Barlow Condensed",sans-serif;font-size:17px;margin-left:6px;letter-spacing:.3px}
+.fin-schede{display:flex;gap:4px;padding:8px 10px 0;background:#e4ebf1;overflow:hidden}
+.fin-schede span{padding:6px 11px;border-radius:6px 6px 0 0;font-weight:600;font-size:13px;color:#4B5D70;white-space:nowrap}
+.fin-schede span.on{background:#f4f7fa;color:#0F2740}
+.fin-corpo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px}
+.fin-col{background:#dde7ee;border-radius:8px;padding:7px}
+.fin-col h4{margin:0 0 6px;font:700 14px/1.1 "Barlow Condensed",sans-serif;display:flex;justify-content:space-between}
+.atl{background:#fff;border-radius:6px;border-left:4px solid #C9D6E0;padding:6px 8px;margin-bottom:6px;box-shadow:0 1px 2px rgba(15,39,64,.1)}
+.atl b{display:block;font:600 14px/1.1 "Barlow Condensed",sans-serif;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.atl small{display:block;font-size:11.5px;color:#4B5D70;line-height:1.25;margin-top:2px}
+.atl.r{border-left-color:var(--rosso)}.atl.a{border-left-color:var(--arancio)}.atl.g{border-left-color:var(--giallo)}.atl.v{border-left-color:var(--verde)}.atl.b{border-left-color:var(--blu)}
+.fin-piede{padding:0 12px 12px;font-size:12px;color:#4B5D70}
+/* tre pilastri */
+.pilastri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.pil{padding:26px;border-radius:14px;background:var(--card);border:1px solid var(--riga)}
+.pil svg{width:42px;height:42px;color:var(--blu)}
+.pil h3{font-size:27px;margin:14px 0 8px}
+.pil p{margin:0;color:var(--soft)}
+h2{font-size:clamp(34px,4.6vw,48px);text-wrap:balance;max-width:20em}
+.intro{font-size:19px;color:var(--soft);max-width:40em;margin:14px 0 0}
+/* funzioni */
+.funz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--riga);border:1px solid var(--riga);border-radius:14px;overflow:hidden;margin-top:34px}
+.f{background:var(--bg);padding:26px}
+.f .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;background:light-dark(#E3EEFA,#16283d);color:light-dark(#08519B,#8FB8D9);margin-bottom:10px}
+.f h3{font-size:24px;margin-bottom:8px}
+.f ul{margin:0;padding-left:18px;color:var(--soft)}
+.f li{margin:3px 0}
+/* stagione */
+.stagione{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.tempo{list-style:none;margin:0;padding:0;border-left:3px solid #2c3746}
+.tempo li{position:relative;padding:0 0 22px 24px}
+.tempo li::before{content:"";position:absolute;left:-9px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--nero);border:3px solid var(--cielo)}
+.tempo b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;color:#fff}
+.tempo span{color:#b5bfca}
+.tempo em{font-style:normal;color:var(--cielo);font-weight:600;font-size:14px;display:block;margin-bottom:2px}
+/* passi */
+.passi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px;counter-reset:p;padding:0;list-style:none}
+.passi li{counter-increment:p;padding-top:58px;position:relative}
+.passi li::before{content:counter(p);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--blu);color:#fff;display:grid;place-items:center;font:700 22px "Barlow Condensed",sans-serif}
+.passi h3{font-size:23px;margin-bottom:6px}
+.passi p{margin:0;color:var(--soft)}
+/* garanzie */
+.garanzie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px;margin-top:30px}
+.gar{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px}
+.gar svg{width:28px;height:28px;color:var(--verde);margin-top:3px}
+.gar h3{font-size:22px}
+.gar p{margin:4px 0 0;color:var(--soft)}
+/* contatti */
+.contatto{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.contatto h2{color:#fff}
+.mail{display:inline-block;margin-top:18px;font:700 24px/1.2 "Barlow Condensed",sans-serif;color:var(--cielo);text-decoration:none;overflow-wrap:anywhere}
+form{background:#15191f;border:1px solid #262d37;border-radius:14px;padding:clamp(18px,3vw,28px);display:grid;gap:14px}
+.riga2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px;color:#dfe5ec}
+input,textarea,select{font:inherit;font-size:16px;padding:11px 12px;border-radius:8px;border:1px solid #39424e;background:#0d1014;color:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+.nota{font-size:14px;color:#a9b3bf;margin:0}
+.esito{display:none;padding:12px 14px;border-radius:8px;background:#12301f;color:#c7f0d6;font-size:15px}
+.esito.on{display:block}
+.errore{color:#ffb4a6;font-size:14px;min-height:1em;margin:0}
+footer{background:#000;color:#8a95a2;font-size:14px;padding:26px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:920px){.hero .wrap,.stagione,.contatto{grid-template-columns:minmax(0,1fr)}.funz{grid-template-columns:repeat(2,minmax(0,1fr))}.passi{grid-template-columns:repeat(2,minmax(0,1fr))}.barra nav{display:none}}
+@media(max-width:640px){.pilastri,.funz,.garanzie,.riga2{grid-template-columns:minmax(0,1fr)}.fin-corpo{grid-template-columns:repeat(2,minmax(0,1fr))}.fin-col:nth-child(3){display:none}.logo span{display:none}}
+@media(max-width:420px){.passi{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.fin{animation:sale .8s ease both .1s}}
+@keyframes sale{from{opacity:0;transform:translateY(16px)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="campo" viewBox="0 0 160 84"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="0.7" y="0.7" width="158.6" height="82.6"/><line x1="80" y1="0" x2="80" y2="84"/><circle cx="80" cy="42" r="19.2"/><rect x="0" y="16.8" width="28.8" height="50.4"/><rect x="131.2" y="16.8" width="28.8" height="50.4"/><rect x="0" y="26.88" width="12.96" height="30.24"/><rect x="147.04" y="26.88" width="12.96" height="30.24"/><path d="M28.8 29.24 A15.97 15.97 0 0 1 28.8 54.76"/><path d="M131.2 29.24 A15.97 15.97 0 0 0 131.2 54.76"/></g><circle cx="80" cy="42" r="5.4" fill="#8FB8D9"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="18.5" x2="14" y2="18.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 6a1 1 0 011-1h5l2 2h9a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 13l2.5 2.5L16 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header class="barra">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Max Academy Pratiche, torna su"><b>MA<i>P</i></b><span><em>M</em>ax <em>A</em>cademy <em>P</em>ratiche</span></a>
+    <nav aria-label="Sezioni"><a href="#perche">Perché MAP</a><a href="#cosa-fa">Cosa fa</a><a href="#stagione">La stagione</a><a href="#sicurezza">Sicurezza</a></nav>
+    <a class="bott" href="#contatti">Contattami</a>
+  </div>
+</header>
+
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="marchio" role="img" aria-label="Logo di Max Academy Pratiche"><span class="lett">MA<i>P</i></span><svg viewBox="0 0 160 84"><use href="#campo"/></svg></div>
+      <h1>Le pratiche della tua Società, finalmente in ordine. Sul vostro PC.</h1>
+      <p class="lead">Max Academy Pratiche raccoglie i documenti dei genitori, controlla visite mediche e scadenze e prepara tutta la burocrazia verso la Federazione, a inizio stagione e ogni settimana. I dati restano sul computer della Società.</p>
+      <div class="azioni"><a class="bott" href="#contatti">Chiedi una presentazione</a><a class="bott vuoto" href="#cosa-fa">Guarda cosa fa</a></div>
+      <ul class="punti"><li>Dati sul PC della Società</li><li>Nessuna app da installare</li><li>Firma sempre il dirigente</li></ul>
+    </div>
+    <div class="fin" role="img" aria-label="Esempio della schermata di MAP: atleti divisi per stato della pratica, con i colori di stato">
+      <div class="fin-testa"><i></i><i></i><i></i><b>Max Academy Pratiche</b></div>
+      <div class="fin-schede"><span>Documenti</span><span>Visite mediche</span><span class="on">Tesseramenti</span><span>Distinte</span></div>
+      <div class="fin-corpo">
+        <div class="fin-col"><h4>Da preparare <span>3</span></h4>
+          <div class="atl r"><b>BIANCHI PIETRO</b><small>Manca la carta d'identità</small></div>
+          <div class="atl a"><b>COLOMBO SARA</b><small>Visita in scadenza: 12 gen</small></div>
+          <div class="atl r"><b>ESPOSITO LUCA</b><small>Certificato da rifare</small></div></div>
+        <div class="fin-col"><h4>Pronte <span>2</span></h4>
+          <div class="atl v"><b>FERRARI MARCO</b><small>Pratica completa</small></div>
+          <div class="atl g"><b>GALLI TOMMASO</b><small>Da firmare sul portale</small></div></div>
+        <div class="fin-col"><h4>In Federazione <span>2</span></h4>
+          <div class="atl b"><b>RICCI ANDREA</b><small>Convalidata il 3 ott</small></div>
+          <div class="atl b"><b>ROMANO DAVIDE</b><small>Convalidata il 5 ott</small></div></div>
+      </div>
+      <div class="fin-piede">Schermata di esempio, nomi inventati.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="perche">
+  <div class="wrap">
+    <h2>Pensato per chi fa il dirigente nel tempo libero</h2>
+    <p class="intro">Documenti sparsi fra chat, email e cassetti, visite scadute scoperte il giorno della partita, pratiche rifatte da capo ogni estate. MAP mette tutto in un posto solo e ti dice cosa fare.</p>
+    <div class="pilastri">
+      <div class="pil"><svg aria-hidden="true"><use href="#i-casa"/></svg><h3>I dati restano a casa vostra</h3><p>Archivio, anagrafiche e documenti stanno sul computer della Società, in cartelle normali che potete aprire, copiare e salvare quando volete. Nessun abbonamento a un gestionale esterno che tiene i vostri dati.</p></div>
+      <div class="pil"><svg aria-hidden="true"><use href="#i-tel"/></svg><h3>Niente app da far installare</h3><p>I genitori mandano le foto dei documenti da una semplice pagina web, o su WhatsApp. Gli allenatori fanno le distinte dal telefono, senza password. Nessuno deve scaricare niente.</p></div>
+      <div class="pil"><svg aria-hidden="true"><use href="#i-cart"/></svg><h3>Tutto in un posto solo</h3><p>Ogni atleta ha la sua cartella con documenti, scadenze e stato della pratica. A colpo d'occhio vedi chi è a posto, chi manca e cosa tocca a te.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cosa-fa" style="background:var(--card)">
+  <div class="wrap">
+    <h2>Cosa fa MAP</h2>
+    <p class="intro">Dal primo documento del genitore all'ultima distinta della stagione.</p>
+    <div class="funz">
+      <div class="f"><span class="tag">Documenti</span><h3>Legge e archivia da solo</h3><ul><li>Riconosce carta d'identità, tessera sanitaria, certificati e moduli</li><li>Trova l'atleta dal codice fiscale o dal nome</li><li>Fronte e retro uniti in un PDF pronto da caricare</li></ul></div>
+      <div class="f"><span class="tag">Visite mediche</span><h3>Nessuna scadenza dimenticata</h3><ul><li>Agonistica e non agonistica per età</li><li>Avviso prima che una visita scada</li><li>Report Excel con le scadenze per squadra</li></ul></div>
+      <div class="f"><span class="tag">Genitori</span><h3>Messaggi pronti</h3><ul><li>Per ogni atleta, l'elenco esatto di cosa manca</li><li>Un tocco per mandarlo su WhatsApp</li><li>Il genitore rimanda la foto e la pratica si aggiorna</li></ul></div>
+      <div class="f"><span class="tag">Federazione</span><h3>Tesseramenti a inizio anno</h3><ul><li>Controlla che ogni pratica sia completa prima di andare sul portale</li><li>Prepara le pratiche e gli allegati sul portale della Federazione</li><li>Legge dal portale lo stato di ogni pratica: convalidata, da correggere</li></ul></div>
+      <div class="f"><span class="tag">Giorno per giorno</span><h3>Distinte e referti</h3><ul><li>Calendario delle gare di ogni squadra</li><li>Controllo dei convocati: tessera, visita, età, riserve</li><li>Promemoria dei referti da caricare dopo le gare in casa</li></ul></div>
+      <div class="f"><span class="tag">Cambio stagione</span><h3>Si riparte senza ricominciare</h3><ul><li>Atleti, regole e contatti portati nella stagione nuova</li><li>Documenti ancora validi recuperati dall'anno prima</li><li>Elenco di chi confermare e chi rinnovare</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band scuro" id="stagione">
+  <div class="wrap stagione">
+    <div>
+      <h2 style="color:#fff">Una stagione con MAP</h2>
+      <p class="intro soft">Il carico burocratico non finisce a settembre: MAP lo segue tutto l'anno, così il lavoro si fa un po' alla volta, non tutto la sera prima.</p>
+    </div>
+    <ol class="tempo">
+      <li><em>Estate</em><b>Si apre la stagione</b><span>Conferme, nuovi iscritti, documenti chiesti ai genitori con un messaggio solo.</span></li>
+      <li><em>Settembre e ottobre</em><b>Tesseramenti</b><span>Pratiche complete controllate, preparate sul portale e firmate dal dirigente.</span></li>
+      <li><em>Ogni settimana</em><b>Distinte e partite</b><span>Convocati controllati, liste sul portale, referti da caricare dopo le gare in casa.</span></li>
+      <li><em>Tutto l'anno</em><b>Visite e scadenze</b><span>Avvisi prima che scada una visita o un documento, con il genitore già da avvisare.</span></li>
+      <li><em>Fine stagione</em><b>Passaggio all'anno dopo</b><span>Archivio chiuso e ordinato, stagione nuova pronta con quello che serve.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="come">
+  <div class="wrap">
+    <h2>Come si comincia</h2>
+    <ol class="passi">
+      <li><h3>Presentazione</h3><p>Ci sentiamo e ti mostro MAP al lavoro su dati di prova.</p></li>
+      <li><h3>Installazione</h3><p>Un programma per Windows sul computer della Società. Si installa come qualsiasi altro.</p></li>
+      <li><h3>Primo archivio</h3><p>Importiamo l'elenco degli atleti e i documenti che avete già.</p></li>
+      <li><h3>Al lavoro</h3><p>Mandi il link ai genitori e agli allenatori e il resto arriva da sé.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="sicurezza" style="background:var(--card)">
+  <div class="wrap">
+    <h2>Il controllo resta al dirigente</h2>
+    <div class="garanzie">
+      <div class="gar"><svg aria-hidden="true"><use href="#i-ok"/></svg><div><h3>Firma e invio solo a mano</h3><p>MAP prepara, ma sul portale della Federazione non firma e non invia mai niente. L'ultima parola è sempre di una persona.</p></div></div>
+      <div class="gar"><svg aria-hidden="true"><use href="#i-ok"/></svg><div><h3>Dati di minori trattati con cura</h3><p>Gli allenatori vedono solo nome, matricola e se il ragazzo può giocare. Niente documenti, niente dati medici.</p></div></div>
+      <div class="gar"><svg aria-hidden="true"><use href="#i-ok"/></svg><div><h3>Il web solo come passaggio</h3><p>Le foto dei genitori passano dal web solo il tempo di arrivare sul PC della Società. L'archivio vero è da voi.</p></div></div>
+      <div class="gar"><svg aria-hidden="true"><use href="#i-ok"/></svg><div><h3>Niente si perde</h3><p>Ogni documento resta con il suo originale e ogni modifica si può annullare.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band scuro" id="contatti">
+  <div class="wrap contatto">
+    <div>
+      <h2>Sei interessato? Contattami</h2>
+      <p class="intro soft">Raccontami com'è fatta la tua Società: ti mostro MAP e capiamo insieme se fa per voi.</p>
+      <a class="mail" href="mailto:smassiminov@gmail.com">smassiminov@gmail.com</a>
+    </div>
+    <form id="modulo" novalidate>
+      <div class="riga2">
+        <label for="nome">Nome e cognome<input id="nome" name="nome" autocomplete="name" required></label>
+        <label for="societa">Società<input id="societa" name="societa" autocomplete="organization" required></label>
+      </div>
+      <div class="riga2">
+        <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        <label for="tel">Telefono (facoltativo)<input id="tel" name="tel" type="tel" autocomplete="tel"></label>
+      </div>
+      <label for="atleti">Quanti atleti avete, più o meno?
+        <select id="atleti" name="atleti"><option>Meno di 100</option><option selected>Da 100 a 250</option><option>Da 250 a 500</option><option>Più di 500</option></select></label>
+      <label for="msg">Messaggio<textarea id="msg" name="msg" placeholder="Per esempio: siamo una scuola calcio con 8 squadre, vorremmo vedere come funzionano le visite mediche."></textarea></label>
+      <p class="errore" id="errore" aria-live="polite"></p>
+      <button class="bott" type="submit">Prepara l'email</button>
+      <p class="nota">Il pulsante apre il tuo programma di posta con il messaggio già scritto: controlla e premi Invia.</p>
+      <div class="esito" id="esito" role="status">Si è aperta la tua posta con il messaggio pronto. Se non si è aperta, scrivi a smassiminov@gmail.com.</div>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Max Academy Pratiche (MAP) · programma per Windows per società sportive</span><span>smassiminov@gmail.com</span></div></footer>
+
+<script>
+{
+  const f = document.getElementById('modulo');
+  const v = id => document.getElementById(id).value.trim();
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const err = document.getElementById('errore');
+    if (!v('nome') || !v('societa')) { err.textContent = 'Scrivi nome e Società.'; return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) { err.textContent = 'Controlla l\'email.'; return; }
+    err.textContent = '';
+    const corpo = ['Nome: ' + v('nome'), 'Società: ' + v('societa'), 'Email: ' + v('email'),
+      'Telefono: ' + (v('tel') || '-'), 'Atleti: ' + v('atleti'), '', v('msg')].join('\n');
+    const oggetto = 'MAP - richiesta di informazioni da ' + v('societa');
+    location.href = 'mailto:smassiminov@gmail.com?subject=' + encodeURIComponent(oggetto) + '&body=' + encodeURIComponent(corpo);
+    document.getElementById('esito').classList.add('on');
+  });
+}
+</script>
+</body>
+</html>
